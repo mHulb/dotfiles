@@ -389,7 +389,7 @@
                                     "key_code": "n",
                                     "modifiers": { "optional": ["any"] }
                                 },
-                                "to": [{ "shell_command": "/bin/bash /Users/janniklasbluhm/dotfiles/rectangle_margins_off.sh" }],
+                                "to": [{ "shell_command": "open -g rectangle://execute-action?name=next-display" }],
                                 "type": "basic"
                             },
                             {
